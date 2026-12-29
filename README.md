@@ -22,12 +22,11 @@ All demo data in these repositories are synthetic and labelled as such. Unpublis
 
 ## Research interests
 
-- Early detection of high-grade serous ovarian cancer
-- Blood-based and tissue molecular biomarkers, including miRNA panels
-- Diagnostic model validation: discrimination, calibration and clinical utility
-- Cancer transcriptomics and differential expression
-- In silico missense variant interpretation and prioritisation
-- Reproducible research: prespecified protocols, external validation, honest reporting of negative results
+- Early detection biomarkers in high-grade serous ovarian cancer
+- Cancer genomics and transcriptomics
+- Interpretable machine learning for biomedical data
+- Biomarker validation: reproducibility, external validation, and clinical relevance
+- Pre-diagnostic biomarker discovery (longer-term extension)
 
 ## Methods and tools
 
